@@ -437,14 +437,14 @@ export default function Account() {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               <span className="font-semibold uppercase tracking-wider text-white/95">Official Delegate Portal</span>
               <span className="text-slate-500">•</span>
-              <span className="text-slate-300">Geneva 2027</span>
+              <span className="text-slate-300">New York 2027</span>
             </div>
             <div className="text-slate-400 text-xs hidden sm:flex items-center gap-3">
               <span className="flex items-center gap-1">
                 <Calendar className="w-3.5 h-3.5 text-[#005EFF]" /> 15–17 November 2027
               </span>
               <span className="flex items-center gap-1">
-                <MapPin className="w-3.5 h-3.5 text-[#F40260]" /> Geneva, Switzerland
+                <MapPin className="w-3.5 h-3.5 text-[#F40260]" /> New York, USA
               </span>
             </div>
           </div>
@@ -533,7 +533,7 @@ export default function Account() {
                   <Ticket className="w-4 h-4" /> Official Event Pass
                 </div>
                 <span className="text-[10px] font-mono uppercase bg-white/20 px-2 py-0.5 rounded-full font-semibold">
-                  Geneva 2027
+                  New York 2027
                 </span>
               </div>
 
@@ -564,7 +564,7 @@ export default function Account() {
                   </div>
                   <div className="flex items-center gap-2">
                     <MapPin className="w-4 h-4 text-[#F40260] shrink-0" />
-                    <span>Geneva International Convention Centre</span>
+                    <span>Meadowlands Exhibition Center</span>
                   </div>
                 </div>
 

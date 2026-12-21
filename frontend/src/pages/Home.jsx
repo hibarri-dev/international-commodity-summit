@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, Award, Calendar, CheckCircle2, ChevronDown, ChevronLeft, ChevronRight, Coffee,
@@ -221,7 +222,7 @@ const TICKETS = [
     name: 'All Access Pass',
     badge: 'Most Popular',
     price: '$1,970',
-    priceSubtitle: 'Per delegate • All 3 days inclusive • Geneva, Switzerland',
+    priceSubtitle: 'Per delegate • All 3 days inclusive • New York, USA',
     features: [
       'Access to all 3 Summit days (Nov 15-17)',
       'Access the 1-on-1 Matchmaking App',
@@ -238,7 +239,7 @@ const TICKETS = [
     name: 'VIP Executive Pass',
     badge: 'Executive Tier',
     price: '$2,970',
-    priceSubtitle: 'Per delegate • Fast-track & VIP Lounge • Geneva, Switzerland',
+    priceSubtitle: 'Per delegate • Fast-track & VIP Lounge • New York, USA',
     features: [
       'Everything included in All Access Pass',
       'Access the 1-on-1 Matchmaking App',
@@ -906,7 +907,7 @@ function TicketsSection({ tickets = TICKETS, onSelectTicket }) {
                 <div className="mt-4">
                   <span className="font-heading font-bold text-4xl sm:text-5xl text-slate-900 tracking-tight">{t.price}</span>
                   <span className="block mt-1 text-xs text-slate-500">
-                    {t.priceSubtitle || 'Per delegate • All 3 days inclusive • Geneva, Switzerland'}
+                    {t.priceSubtitle || 'Per delegate • All 3 days inclusive • New York, USA'}
                   </span>
                 </div>
               </div>
@@ -1207,7 +1208,7 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="International Commodity Summit 2027 | Geneva, Switzerland"
+        title="International Commodity Summit 2027 | New York, USA"
         description="International Commodity Summit (ICS) - 15 to 17 November 2027 at Meadowlands Exhibition Center, New York. Bringing together global commodity traders, finance, energy, and agriculture."
         path="/"
       />

@@ -16,7 +16,7 @@ export default function Footer() {
               className="h-10 w-auto"
             />
           </Link>
-          <span className="text-[11px] text-slate-600 font-medium">Geneva, Switzerland • 15–17 November 2027</span>
+          <span className="text-[11px] text-slate-600 font-medium">New York, USA • 15–17 November 2027</span>
         </div>
 
         <nav className="flex flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 gap-y-2 font-medium text-xs text-black">
