@@ -26,7 +26,7 @@ const NAV_LINKS = [
 const EXPLORE_LINKS = [
   { label: 'Sectors & Industries', to: '/#industries', icon: Layers, desc: 'Mining, Energy, Ag, Metals & Finance' },
   { label: '2025 Highlights', to: '/#brands-2025', icon: Sparkles, desc: 'Previous summit stats & partners' },
-  { label: 'Photo Gallery', to: '/#gallery-2025', icon: Image, desc: 'Moments from Geneva summits' },
+  { label: 'Photo Gallery', to: '/#gallery-2025', icon: Image, desc: 'Moments from past summits' },
   { label: 'Official Event App', to: '/#app', icon: Smartphone, desc: 'AI-powered networking app' },
 ];
 
@@ -150,7 +150,7 @@ export default function Navbar() {
             >
               <div className="flex items-center justify-between pb-2.5 mb-2 border-b border-slate-100 px-2 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
                 <span>Summit Navigation</span>
-                <span className="text-[10px] lowercase text-slate-400 font-normal">geneva 2027</span>
+                <span className="text-[10px] lowercase text-slate-400 font-normal">new york 2027</span>
               </div>
 
               {/* Primary Program Links */}

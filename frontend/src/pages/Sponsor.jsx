@@ -87,8 +87,8 @@ export default function Sponsor() {
   return (
     <>
       <Seo
-        title="Sponsor the International Commodity Summit 2027 | Geneva"
-        description="Partner with the world's leading commodity conference in Geneva. Request real-time sponsorship opportunities and official package pricing."
+        title="Sponsor the International Commodity Summit 2027 | New York"
+        description="Partner with the world's leading commodity conference in New York. Request real-time sponsorship opportunities and official package pricing."
       />
 
       {/* Hero Header */}
@@ -97,7 +97,7 @@ export default function Sponsor() {
         <div className="max-w-6xl mx-auto relative z-10 text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold tracking-wider uppercase mb-5 text-white/90">
             <Award className="w-4 h-4 text-[#F40260]" />
-            <span>Geneva 2027 • Official Sponsorship</span>
+            <span>New York 2027 • Official Sponsorship</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
@@ -109,7 +109,7 @@ export default function Sponsor() {
 
           <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
             Position your organization in front of 3,000+ senior trade executives, institutional investors, commodity
-            producers, and global policymakers in Geneva, Switzerland.
+            producers, and global policymakers in New York, USA.
           </p>
         </div>
       </section>
